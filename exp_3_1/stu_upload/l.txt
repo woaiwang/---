@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: VGG",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/opt/code_chap_2_3/code_chap_2_3_student/exp_3_1_vgg/main_exp_3_1.py",
+            // 重点是这一行：必须进入到 exp_3_1_vgg 文件夹，../ 才能找到上一级的文件
+            "cwd": "/opt/code_chap_2_3/code_chap_2_3_student/exp_3_1_vgg"
+        }
+    ]
+}
